@@ -1,0 +1,342 @@
+<meta charset="utf-8" />
+
+<style>
+    .table-container {
+        max-height: 80vh;
+        overflow-y: auto;
+        position: relative;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    thead th {
+        position: -webkit-sticky;
+        /* for Safari */
+        position: sticky;
+        top: 0;
+        background-color: #f2f2f2;
+        z-index: 1;
+    }
+
+    td,
+    th {
+        font-family: monospace;
+        font-size: 14px;
+        text-align: right;
+        vertical-align: top;
+        padding: 4px;
+        border: 1px solid #ddd;
+    }
+</style>
+
+<div class="table-container">
+    <table border="1">
+        <thead>
+            <tr style="text-align: right;">
+                <th>name</th>
+                <th>id</th>
+                <th>date</th>
+                <th>price</th>
+                <th>change</th>
+                <th>pctChange</th>
+                <th>pctStdDev5</th>
+                <th>pctStdDev10</th>
+                <th>pctStdDev20</th>
+                <th>pctStdDev30</th>
+                <th>sma5</th>
+                <th>stddev5</th>
+                <th>atr5</th>
+                <th>atr20</th>
+                <th>natr5</th>
+                <th>natr20</th>
+                <th>bias5</th>
+                <th>bias20</th>
+                <th>brkDate</th>
+                <th>brkDays</th>
+                <th>dnStk</th>
+                <th>pb1</th>
+                <th>pb1Days</th>
+                <th>sma20</th>
+                <th>pb2</th>
+                <th>bw2</th>
+                <th>total</th>
+                <th>score</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td >50ETF</td>
+                <td >510050.SS</td>
+                <td >2026-12-04</td>
+                <td >2.89</td>
+                <td >0.00</td>
+                <td >-0.1%</td>
+                <td >0.8%</td>
+                <td >1.5%</td>
+                <td >1.0%</td>
+                <td >0.9%</td>
+                <td >2.9</td>
+                <td >0.0</td>
+                <td >0.04</td>
+                <td >0.04</td>
+                <td >1.5</td>
+                <td >1.4</td>
+                <td >-1.2%</td>
+                <td style="background-color: #dcedc8;">-0.2%</td>
+                <td >2026-12-03</td>
+                <td >1</td>
+                <td >4</td>
+                <td >+0.39</td>
+                <td >0</td>
+                <td >2.898</td>
+                <td style="background-color: #dcedc8;">+0.44</td>
+                <td >8.6</td>
+                <td >8.6</td>
+                <td >0</td>
+            </tr>
+            <tr>
+                <td >500ETF</td>
+                <td >510500.SS</td>
+                <td >2026-12-04</td>
+                <td >6.45</td>
+                <td >-0.19</td>
+                <td >-2.9%</td>
+                <td >2.2%</td>
+                <td >3.5%</td>
+                <td >2.7%</td>
+                <td >2.7%</td>
+                <td >6.6</td>
+                <td >0.1</td>
+                <td >0.22</td>
+                <td >0.21</td>
+                <td >3.3</td>
+                <td >3.2</td>
+                <td >-1.8%</td>
+                <td >+0.9%</td>
+                <td >2026-12-03</td>
+                <td >1</td>
+                <td >1</td>
+                <td >+0.61</td>
+                <td >0</td>
+                <td >6.389</td>
+                <td style="background-color: #ffcdd2;">+0.56</td>
+                <td >20.3</td>
+                <td >20.3</td>
+                <td >3</td>
+            </tr>
+            <tr>
+                <td >半導體ETF</td>
+                <td >561980.SS</td>
+                <td >2026-12-04</td>
+                <td >0.57</td>
+                <td >-0.01</td>
+                <td >-1.4%</td>
+                <td style="background-color: #e57373;">4.6%</td>
+                <td >5.5%</td>
+                <td >4.4%</td>
+                <td >4.9%</td>
+                <td >0.6</td>
+                <td >0.0</td>
+                <td >0.03</td>
+                <td >0.03</td>
+                <td >5.1</td>
+                <td >5.8</td>
+                <td >-0.7%</td>
+                <td style="background-color: #e57373;">+8.4%</td>
+                <td >2026-12-03</td>
+                <td >1</td>
+                <td >2</td>
+                <td style="background-color: #e57373;">+1.18</td>
+                <td >5</td>
+                <td >0.528</td>
+                <td style="background-color: #ffcdd2;">+0.84</td>
+                <td >39.4</td>
+                <td >39.4</td>
+                <td style="background-color: #ffcdd2;">7</td>
+            </tr>
+            <tr>
+                <td >機器人ETF</td>
+                <td >562500.SS</td>
+                <td >2026-12-04</td>
+                <td >0.84</td>
+                <td >-0.03</td>
+                <td >-3.1%</td>
+                <td >4.2%</td>
+                <td >5.0%</td>
+                <td >3.9%</td>
+                <td >3.7%</td>
+                <td >0.9</td>
+                <td >0.0</td>
+                <td >0.04</td>
+                <td >0.04</td>
+                <td >4.6</td>
+                <td >4.3</td>
+                <td >-3.1%</td>
+                <td >+0.3%</td>
+                <td >2026-12-03</td>
+                <td >1</td>
+                <td >2</td>
+                <td >+0.53</td>
+                <td >0</td>
+                <td >0.835</td>
+                <td style="background-color: #ffcdd2;">+0.51</td>
+                <td >29.2</td>
+                <td >29.2</td>
+                <td >5</td>
+            </tr>
+            <tr>
+                <td >工業富聯</td>
+                <td >601138.SS</td>
+                <td >2026-12-04</td>
+                <td >41.29</td>
+                <td >-2.39</td>
+                <td >-5.5%</td>
+                <td >3.4%</td>
+                <td >4.8%</td>
+                <td style="background-color: #ffcdd2;">5.1%</td>
+                <td style="background-color: #ffcdd2;">5.1%</td>
+                <td >43.8</td>
+                <td >1.5</td>
+                <td >2.47</td>
+                <td >2.61</td>
+                <td style="background-color: #ffcdd2;">6.0</td>
+                <td style="background-color: #ffcdd2;">6.3</td>
+                <td style="background-color: #aed581;">-5.8%</td>
+                <td >+0.3%</td>
+                <td >2026-12-03</td>
+                <td >1</td>
+                <td >2</td>
+                <td >+0.52</td>
+                <td >0</td>
+                <td >41.17</td>
+                <td style="background-color: #ffcdd2;">+0.51</td>
+                <td >36.7</td>
+                <td >36.7</td>
+                <td >6</td>
+            </tr>
+            <tr>
+                <td >長鑫科技</td>
+                <td >688825.SS</td>
+                <td >2026-12-04</td>
+                <td >39.30</td>
+                <td >+0.20</td>
+                <td >+0.5%</td>
+                <td >3.7%</td>
+                <td style="background-color: #ffcdd2;">5.9%</td>
+                <td >4.9%</td>
+                <td style="background-color: #ffcdd2;">5.1%</td>
+                <td >39.4</td>
+                <td >0.2</td>
+                <td >2.22</td>
+                <td >2.39</td>
+                <td >5.7</td>
+                <td >6.1</td>
+                <td style="background-color: #e57373;">-0.2%</td>
+                <td style="background-color: #ffcdd2;">+3.5%</td>
+                <td >2026-12-02</td>
+                <td >2</td>
+                <td >0</td>
+                <td >+0.77</td>
+                <td >0</td>
+                <td >37.98</td>
+                <td style="background-color: #ffcdd2;">+0.63</td>
+                <td >35.1</td>
+                <td >35.1</td>
+                <td >6</td>
+            </tr>
+            <tr>
+                <td >科大訊飛</td>
+                <td >002230.SZ</td>
+                <td >2026-12-04</td>
+                <td >36.39</td>
+                <td >-0.41</td>
+                <td >-1.1%</td>
+                <td >1.7%</td>
+                <td >2.7%</td>
+                <td >2.2%</td>
+                <td >2.2%</td>
+                <td >36.5</td>
+                <td >0.3</td>
+                <td >1.14</td>
+                <td >1.05</td>
+                <td >3.1</td>
+                <td >2.9</td>
+                <td style="background-color: #e57373;">-0.2%</td>
+                <td >+0.1%</td>
+                <td >2026-12-03</td>
+                <td >1</td>
+                <td >1</td>
+                <td >+0.52</td>
+                <td >0</td>
+                <td >36.35</td>
+                <td style="background-color: #ffcdd2;">+0.51</td>
+                <td >15.2</td>
+                <td >15.2</td>
+                <td >1</td>
+            </tr>
+            <tr>
+                <td >勝宏</td>
+                <td >300476.SZ</td>
+                <td >2026-12-04</td>
+                <td >131.71</td>
+                <td >-8.49</td>
+                <td >-6.1%</td>
+                <td style="background-color: #ffcdd2;">4.3%</td>
+                <td style="background-color: #e57373;">6.2%</td>
+                <td style="background-color: #e57373;">6.7%</td>
+                <td style="background-color: #e57373;">7.1%</td>
+                <td >139.5</td>
+                <td >4.7</td>
+                <td >11.91</td>
+                <td >12.71</td>
+                <td style="background-color: #e57373;">9.0</td>
+                <td style="background-color: #e57373;">9.7</td>
+                <td style="background-color: #dcedc8;">-5.6%</td>
+                <td style="background-color: #ffcdd2;">+3.5%</td>
+                <td >2026-12-03</td>
+                <td >1</td>
+                <td >2</td>
+                <td >+0.67</td>
+                <td >0</td>
+                <td >127.23</td>
+                <td style="background-color: #ffcdd2;">+0.59</td>
+                <td >52.2</td>
+                <td >52.2</td>
+                <td style="background-color: #e57373;">10</td>
+            </tr>
+            <tr>
+                <td >寧德時代</td>
+                <td >300750.SZ</td>
+                <td >2026-12-04</td>
+                <td >205.02</td>
+                <td >-6.63</td>
+                <td >-3.1%</td>
+                <td >2.1%</td>
+                <td >3.6%</td>
+                <td >2.7%</td>
+                <td >2.8%</td>
+                <td >213.7</td>
+                <td >5.4</td>
+                <td >9.48</td>
+                <td >10.22</td>
+                <td >4.6</td>
+                <td >5.0</td>
+                <td >-4.0%</td>
+                <td style="background-color: #aed581;">-10.0%</td>
+                <td >2026-12-03</td>
+                <td >1</td>
+                <td >3</td>
+                <td style="background-color: #aed581;">-0.28</td>
+                <td >-3</td>
+                <td >227.84</td>
+                <td style="background-color: #dcedc8;">+0.11</td>
+                <td >35.0</td>
+                <td >35.0</td>
+                <td >6</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
